@@ -25,4 +25,18 @@ if (true){
     console.log(result);
     
 }
-console.log(result);
+
+
+
+//Lexical Environment
+ 
+function outter(){
+    let name = 'BD';
+    function inner(){
+        console.log(name);
+        
+    }
+    inner();
+}
+
+outter();
